@@ -1,3 +1,7 @@
+**COMING SOON**
+
+
+
 <div align="center">
 
 <img src="assets/svg/hero-frame.svg" alt="terminal-pro: neon terminal toolkit with live system monitor, smart prompt and ASCII art engine" width="100%"/>
